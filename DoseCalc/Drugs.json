@@ -1052,7 +1052,9 @@
    "fr": "Héparine",
    "en": "Heparin"
   },
-  "brands": [],
+  "brands": [
+   "Heparin LEO"
+  ],
   "drugClass": {
    "fr": "Anticoagulant (héparine non fractionnée)",
    "en": "Anticoagulant (unfractionated heparin)"
@@ -1742,7 +1744,9 @@
    "fr": "Lactulose",
    "en": "Lactulose"
   },
-  "brands": [],
+  "brands": [
+   "Generlac"
+  ],
   "drugClass": {
    "fr": "Laxatif osmotique",
    "en": "Osmotic laxative"
@@ -3982,7 +3986,9 @@
    "fr": "Thiamine (vitamine B1)",
    "en": "Thiamine (vitamin B1)"
   },
-  "brands": [],
+  "brands": [
+   "Jamieson B1"
+  ],
   "drugClass": {
    "fr": "Vitamine",
    "en": "Vitamin"
@@ -4071,7 +4077,9 @@
    "fr": "Cyanocobalamine (vitamine B12)",
    "en": "Cyanocobalamin (vitamin B12)"
   },
-  "brands": [],
+  "brands": [
+   "Jamieson B12"
+  ],
   "drugClass": {
    "fr": "Vitamine",
    "en": "Vitamin"
@@ -4114,7 +4122,9 @@
    "fr": "Acide folique (vitamine B9)",
    "en": "Folic acid (vitamin B9)"
   },
-  "brands": [],
+  "brands": [
+   "Apo-Folic"
+  ],
   "drugClass": {
    "fr": "Vitamine",
    "en": "Vitamin"
@@ -4142,8 +4152,12 @@
    ]
   },
   "watch": {
-   "fr": [],
-   "en": []
+   "fr": [
+    "Vérifier la vitamine B12 et la formule sanguine."
+   ],
+   "en": [
+    "Check vitamin B12 and blood counts."
+   ]
   }
  },
  {
@@ -4673,7 +4687,9 @@
    "fr": "Glycérine (suppositoire)",
    "en": "Glycerin (suppository)"
   },
-  "brands": [],
+  "brands": [
+   "Fleet Glycerin"
+  ],
   "drugClass": {
    "fr": "Laxatif (suppositoire)",
    "en": "Laxative (suppository)"
@@ -5837,6 +5853,4803 @@
     "Remove the old patch",
     "Rotate sites",
     "Can be removed at bedtime for sleep problems (per the order)"
+   ]
+  }
+ },
+ {
+  "id": "enalapril",
+  "category": "cardio",
+  "name": {
+   "fr": "Énalapril",
+   "en": "Enalapril"
+  },
+  "brands": [
+   "Vasotec"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "lisinopril",
+  "category": "cardio",
+  "name": {
+   "fr": "Lisinopril",
+   "en": "Lisinopril"
+  },
+  "brands": [
+   "Zestril"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "captopril",
+  "category": "cardio",
+  "name": {
+   "fr": "Captopril",
+   "en": "Captopril"
+  },
+  "brands": [
+   "Capoten"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "fosinopril",
+  "category": "cardio",
+  "name": {
+   "fr": "Fosinopril",
+   "en": "Fosinopril"
+  },
+  "brands": [
+   "Monopril"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "quinapril",
+  "category": "cardio",
+  "name": {
+   "fr": "Quinapril",
+   "en": "Quinapril"
+  },
+  "brands": [
+   "Accupril"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "trandolapril",
+  "category": "cardio",
+  "name": {
+   "fr": "Trandolapril",
+   "en": "Trandolapril"
+  },
+  "brands": [
+   "Mavik"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "benazepril",
+  "category": "cardio",
+  "name": {
+   "fr": "Bénazépril",
+   "en": "Benazepril"
+  },
+  "brands": [
+   "Lotensin"
+  ],
+  "drugClass": {
+   "fr": "IECA",
+   "en": "ACE inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Toux sèche, hyperkaliémie, angioœdème"
+   ],
+   "en": [
+    "Dry cough, high potassium, angioedema"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, créatinine et potassium. Urgence si enflure de la langue"
+   ],
+   "en": [
+    "BP, creatinine and potassium. Tongue swelling is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "valsartan",
+  "category": "cardio",
+  "name": {
+   "fr": "Valsartan",
+   "en": "Valsartan"
+  },
+  "brands": [
+   "Diovan"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "telmisartan",
+  "category": "cardio",
+  "name": {
+   "fr": "Telmisartan",
+   "en": "Telmisartan"
+  },
+  "brands": [
+   "Micardis"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "irbesartan",
+  "category": "cardio",
+  "name": {
+   "fr": "Irbésartan",
+   "en": "Irbesartan"
+  },
+  "brands": [
+   "Avapro"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "olmesartan",
+  "category": "cardio",
+  "name": {
+   "fr": "Olmésartan",
+   "en": "Olmesartan"
+  },
+  "brands": [
+   "Olmetec"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "azilsartan-medoxomil",
+  "category": "cardio",
+  "name": {
+   "fr": "Azilsartan médoxomil",
+   "en": "Azilsartan medoxomil"
+  },
+  "brands": [
+   "Edarbi"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "eprosartan",
+  "category": "cardio",
+  "name": {
+   "fr": "Éprosartan",
+   "en": "Eprosartan"
+  },
+  "brands": [
+   "Teveten"
+  ],
+  "drugClass": {
+   "fr": "ARA",
+   "en": "ARB"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Étourdissements, hyperkaliémie"
+   ],
+   "en": [
+    "Dizziness, high potassium"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, fonction rénale, potassium et grossesse"
+   ],
+   "en": [
+    "BP, renal function, potassium and pregnancy"
+   ]
+  }
+ },
+ {
+  "id": "atenolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Aténolol",
+   "en": "Atenolol"
+  },
+  "brands": [
+   "Tenormin"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "propranolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Propranolol",
+   "en": "Propranolol"
+  },
+  "brands": [
+   "Inderal"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "nadolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Nadolol",
+   "en": "Nadolol"
+  },
+  "brands": [
+   "Corgard"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "labetalol",
+  "category": "cardio",
+  "name": {
+   "fr": "Labétalol",
+   "en": "Labetalol"
+  },
+  "brands": [
+   "Trandate"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "nebivolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Nébivolol",
+   "en": "Nebivolol"
+  },
+  "brands": [
+   "Bystolic"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "pindolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Pindolol",
+   "en": "Pindolol"
+  },
+  "brands": [
+   "Visken"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "acebutolol",
+  "category": "cardio",
+  "name": {
+   "fr": "Acebutolol",
+   "en": "Acebutolol"
+  },
+  "brands": [
+   "Sectral"
+  ],
+  "drugClass": {
+   "fr": "Bêtabloquant",
+   "en": "Beta blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Bradycardie, fatigue, hypotension"
+   ],
+   "en": [
+    "Slow pulse, fatigue, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls et TA avant la dose. Surveiller les chutes"
+   ],
+   "en": [
+    "Pulse and BP before dose. Watch for falls"
+   ]
+  }
+ },
+ {
+  "id": "nifedipine",
+  "category": "cardio",
+  "name": {
+   "fr": "Nifédipine",
+   "en": "Nifedipine"
+  },
+  "brands": [
+   "Adalat XL"
+  ],
+  "drugClass": {
+   "fr": "Bloqueur calcique",
+   "en": "Calcium channel blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Œdème, céphalées, bouffées de chaleur"
+   ],
+   "en": [
+    "Edema, headache, flushing"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA et chevilles. Ne pas écraser les comprimés à libération prolongée"
+   ],
+   "en": [
+    "BP and ankles. Do not crush extended-release tablets"
+   ]
+  }
+ },
+ {
+  "id": "felodipine",
+  "category": "cardio",
+  "name": {
+   "fr": "Félodipine",
+   "en": "Felodipine"
+  },
+  "brands": [
+   "Plendil"
+  ],
+  "drugClass": {
+   "fr": "Bloqueur calcique",
+   "en": "Calcium channel blocker"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Œdème, céphalées, bouffées de chaleur"
+   ],
+   "en": [
+    "Edema, headache, flushing"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA et chevilles. Ne pas écraser les comprimés à libération prolongée"
+   ],
+   "en": [
+    "BP and ankles. Do not crush extended-release tablets"
+   ]
+  }
+ },
+ {
+  "id": "simvastatin",
+  "category": "cardio",
+  "name": {
+   "fr": "Simvastatine",
+   "en": "Simvastatin"
+  },
+  "brands": [
+   "Zocor"
+  ],
+  "drugClass": {
+   "fr": "Statine",
+   "en": "Statin"
+  },
+  "why": {
+   "fr": [
+    "Excès de cholestérol LDL"
+   ],
+   "en": [
+    "High LDL cholesterol"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Myalgie, hausse des enzymes hépatiques"
+   ],
+   "en": [
+    "Muscle pain, elevated liver enzymes"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et bilan lipidique. Signaler faiblesse ou urines foncées"
+   ],
+   "en": [
+    "Interactions and lipids. Report weakness or dark urine"
+   ]
+  }
+ },
+ {
+  "id": "pravastatin",
+  "category": "cardio",
+  "name": {
+   "fr": "Pravastatine",
+   "en": "Pravastatin"
+  },
+  "brands": [
+   "Pravachol"
+  ],
+  "drugClass": {
+   "fr": "Statine",
+   "en": "Statin"
+  },
+  "why": {
+   "fr": [
+    "Excès de cholestérol LDL"
+   ],
+   "en": [
+    "High LDL cholesterol"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Myalgie, hausse des enzymes hépatiques"
+   ],
+   "en": [
+    "Muscle pain, elevated liver enzymes"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et bilan lipidique. Signaler faiblesse ou urines foncées"
+   ],
+   "en": [
+    "Interactions and lipids. Report weakness or dark urine"
+   ]
+  }
+ },
+ {
+  "id": "lovastatin",
+  "category": "cardio",
+  "name": {
+   "fr": "Lovastatine",
+   "en": "Lovastatin"
+  },
+  "brands": [
+   "Mevacor"
+  ],
+  "drugClass": {
+   "fr": "Statine",
+   "en": "Statin"
+  },
+  "why": {
+   "fr": [
+    "Excès de cholestérol LDL"
+   ],
+   "en": [
+    "High LDL cholesterol"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Myalgie, hausse des enzymes hépatiques"
+   ],
+   "en": [
+    "Muscle pain, elevated liver enzymes"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et bilan lipidique. Signaler faiblesse ou urines foncées"
+   ],
+   "en": [
+    "Interactions and lipids. Report weakness or dark urine"
+   ]
+  }
+ },
+ {
+  "id": "fluvastatin",
+  "category": "cardio",
+  "name": {
+   "fr": "Fluvastatine",
+   "en": "Fluvastatin"
+  },
+  "brands": [
+   "Lescol"
+  ],
+  "drugClass": {
+   "fr": "Statine",
+   "en": "Statin"
+  },
+  "why": {
+   "fr": [
+    "Excès de cholestérol LDL"
+   ],
+   "en": [
+    "High LDL cholesterol"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Myalgie, hausse des enzymes hépatiques"
+   ],
+   "en": [
+    "Muscle pain, elevated liver enzymes"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et bilan lipidique. Signaler faiblesse ou urines foncées"
+   ],
+   "en": [
+    "Interactions and lipids. Report weakness or dark urine"
+   ]
+  }
+ },
+ {
+  "id": "indapamide",
+  "category": "cardio",
+  "name": {
+   "fr": "Indapamide",
+   "en": "Indapamide"
+  },
+  "brands": [
+   "Lozide"
+  ],
+  "drugClass": {
+   "fr": "Diurétique apparenté aux thiazides",
+   "en": "Thiazide-like diuretic"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hypokaliémie, hyponatrémie, vertiges"
+   ],
+   "en": [
+    "Low potassium, low sodium, dizziness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, poids, sodium, potassium et fonction rénale"
+   ],
+   "en": [
+    "BP, weight, sodium, potassium and kidney function"
+   ]
+  }
+ },
+ {
+  "id": "chlorthalidone",
+  "category": "cardio",
+  "name": {
+   "fr": "Chlorthalidone",
+   "en": "Chlorthalidone"
+  },
+  "brands": [
+   "Hygroton"
+  ],
+  "drugClass": {
+   "fr": "Diurétique apparenté aux thiazides",
+   "en": "Thiazide-like diuretic"
+  },
+  "why": {
+   "fr": [
+    "Hypertension"
+   ],
+   "en": [
+    "High blood pressure"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hypokaliémie, hyponatrémie, vertiges"
+   ],
+   "en": [
+    "Low potassium, low sodium, dizziness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, poids, sodium, potassium et fonction rénale"
+   ],
+   "en": [
+    "BP, weight, sodium, potassium and kidney function"
+   ]
+  }
+ },
+ {
+  "id": "dalteparin",
+  "category": "blood",
+  "name": {
+   "fr": "Daltéparine",
+   "en": "Dalteparin"
+  },
+  "brands": [
+   "Fragmin"
+  ],
+  "drugClass": {
+   "fr": "Héparine de faible poids moléculaire",
+   "en": "Low molecular weight heparin"
+  },
+  "why": {
+   "fr": [
+    "Prévention ou traitement des thromboses"
+   ],
+   "en": [
+    "Prevention or treatment of clots"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Saignement, hématome, thrombopénie"
+   ],
+   "en": [
+    "Bleeding, bruising, low platelets"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Alerte élevée. Vérifier poids, reins, plaquettes et saignements"
+   ],
+   "en": [
+    "High alert. Check weight, renal function, platelets and bleeding"
+   ]
+  }
+ },
+ {
+  "id": "tinzaparin",
+  "category": "blood",
+  "name": {
+   "fr": "Tinzaparine",
+   "en": "Tinzaparin"
+  },
+  "brands": [
+   "Innohep"
+  ],
+  "drugClass": {
+   "fr": "Héparine de faible poids moléculaire",
+   "en": "Low molecular weight heparin"
+  },
+  "why": {
+   "fr": [
+    "Prévention ou traitement des thromboses"
+   ],
+   "en": [
+    "Prevention or treatment of clots"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Saignement, hématome, thrombopénie"
+   ],
+   "en": [
+    "Bleeding, bruising, low platelets"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Alerte élevée. Vérifier poids, reins, plaquettes et saignements"
+   ],
+   "en": [
+    "High alert. Check weight, renal function, platelets and bleeding"
+   ]
+  }
+ },
+ {
+  "id": "dabigatran",
+  "category": "blood",
+  "name": {
+   "fr": "Dabigatran",
+   "en": "Dabigatran"
+  },
+  "brands": [
+   "Pradaxa"
+  ],
+  "drugClass": {
+   "fr": "Anticoagulant oral direct",
+   "en": "Direct oral anticoagulant"
+  },
+  "why": {
+   "fr": [
+    "Prévention des AVC en fibrillation auriculaire non valvulaire"
+   ],
+   "en": [
+    "Stroke prevention in nonvalvular atrial fibrillation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hémorragie, anémie"
+   ],
+   "en": [
+    "Bleeding, anemia"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Alerte élevée. Fonction rénale, dernière dose et saignements"
+   ],
+   "en": [
+    "High alert. Kidney function, last dose and bleeding"
+   ]
+  }
+ },
+ {
+  "id": "edoxaban",
+  "category": "blood",
+  "name": {
+   "fr": "Édoxaban",
+   "en": "Edoxaban"
+  },
+  "brands": [
+   "Lixiana"
+  ],
+  "drugClass": {
+   "fr": "Anticoagulant oral direct",
+   "en": "Direct oral anticoagulant"
+  },
+  "why": {
+   "fr": [
+    "Prévention des AVC en fibrillation auriculaire non valvulaire"
+   ],
+   "en": [
+    "Stroke prevention in nonvalvular atrial fibrillation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hémorragie, anémie"
+   ],
+   "en": [
+    "Bleeding, anemia"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Alerte élevée. Fonction rénale, dernière dose et saignements"
+   ],
+   "en": [
+    "High alert. Kidney function, last dose and bleeding"
+   ]
+  }
+ },
+ {
+  "id": "linagliptin",
+  "category": "endo",
+  "name": {
+   "fr": "Linagliptine",
+   "en": "Linagliptin"
+  },
+  "brands": [
+   "Trajenta"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la DPP-4",
+   "en": "DPP-4 inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, pancréatite rare"
+   ],
+   "en": [
+    "Headache, rare pancreatitis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie et douleur abdominale persistante"
+   ],
+   "en": [
+    "Blood glucose and persistent abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "saxagliptin",
+  "category": "endo",
+  "name": {
+   "fr": "Saxagliptine",
+   "en": "Saxagliptin"
+  },
+  "brands": [
+   "Onglyza"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la DPP-4",
+   "en": "DPP-4 inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, pancréatite rare"
+   ],
+   "en": [
+    "Headache, rare pancreatitis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie et douleur abdominale persistante"
+   ],
+   "en": [
+    "Blood glucose and persistent abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "alogliptin",
+  "category": "endo",
+  "name": {
+   "fr": "Alogliptine",
+   "en": "Alogliptin"
+  },
+  "brands": [
+   "Nesina"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la DPP-4",
+   "en": "DPP-4 inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, pancréatite rare"
+   ],
+   "en": [
+    "Headache, rare pancreatitis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie et douleur abdominale persistante"
+   ],
+   "en": [
+    "Blood glucose and persistent abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "dapagliflozin",
+  "category": "endo",
+  "name": {
+   "fr": "Dapagliflozine",
+   "en": "Dapagliflozin"
+  },
+  "brands": [
+   "Forxiga"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur du SGLT2",
+   "en": "SGLT2 inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Mycoses génitales, déshydratation, acidocétose"
+   ],
+   "en": [
+    "Genital yeast infections, dehydration, ketoacidosis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Hydratation et reins. Signaler nausées et respiration rapide même sans hyperglycémie marquée"
+   ],
+   "en": [
+    "Hydration and kidney function. Report nausea and rapid breathing even without marked hyperglycemia"
+   ]
+  }
+ },
+ {
+  "id": "canagliflozin",
+  "category": "endo",
+  "name": {
+   "fr": "Canagliflozine",
+   "en": "Canagliflozin"
+  },
+  "brands": [
+   "Invokana"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur du SGLT2",
+   "en": "SGLT2 inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Mycoses génitales, déshydratation, acidocétose"
+   ],
+   "en": [
+    "Genital yeast infections, dehydration, ketoacidosis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Hydratation et reins. Signaler nausées et respiration rapide même sans hyperglycémie marquée"
+   ],
+   "en": [
+    "Hydration and kidney function. Report nausea and rapid breathing even without marked hyperglycemia"
+   ]
+  }
+ },
+ {
+  "id": "semaglutide",
+  "category": "endo",
+  "name": {
+   "fr": "Sémaglutide",
+   "en": "Semaglutide"
+  },
+  "brands": [
+   "Ozempic"
+  ],
+  "drugClass": {
+   "fr": "Agoniste du GLP-1",
+   "en": "GLP-1 agonist"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, diarrhée, vomissements"
+   ],
+   "en": [
+    "Nausea, diarrhea, vomiting"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vérifier fréquence et produit. Surveiller hydratation et douleur abdominale intense"
+   ],
+   "en": [
+    "Check frequency and product. Monitor hydration and severe abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "liraglutide",
+  "category": "endo",
+  "name": {
+   "fr": "Liraglutide",
+   "en": "Liraglutide"
+  },
+  "brands": [
+   "Victoza"
+  ],
+  "drugClass": {
+   "fr": "Agoniste du GLP-1",
+   "en": "GLP-1 agonist"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, diarrhée, vomissements"
+   ],
+   "en": [
+    "Nausea, diarrhea, vomiting"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vérifier fréquence et produit. Surveiller hydratation et douleur abdominale intense"
+   ],
+   "en": [
+    "Check frequency and product. Monitor hydration and severe abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "dulaglutide",
+  "category": "endo",
+  "name": {
+   "fr": "Dulaglutide",
+   "en": "Dulaglutide"
+  },
+  "brands": [
+   "Trulicity"
+  ],
+  "drugClass": {
+   "fr": "Agoniste du GLP-1",
+   "en": "GLP-1 agonist"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, diarrhée, vomissements"
+   ],
+   "en": [
+    "Nausea, diarrhea, vomiting"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vérifier fréquence et produit. Surveiller hydratation et douleur abdominale intense"
+   ],
+   "en": [
+    "Check frequency and product. Monitor hydration and severe abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "exenatide",
+  "category": "endo",
+  "name": {
+   "fr": "Exénatide",
+   "en": "Exenatide"
+  },
+  "brands": [
+   "Byetta"
+  ],
+  "drugClass": {
+   "fr": "Agoniste du GLP-1",
+   "en": "GLP-1 agonist"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, diarrhée, vomissements"
+   ],
+   "en": [
+    "Nausea, diarrhea, vomiting"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vérifier fréquence et produit. Surveiller hydratation et douleur abdominale intense"
+   ],
+   "en": [
+    "Check frequency and product. Monitor hydration and severe abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "lixisenatide",
+  "category": "endo",
+  "name": {
+   "fr": "Lixisénatide",
+   "en": "Lixisenatide"
+  },
+  "brands": [
+   "Adlyxine"
+  ],
+  "drugClass": {
+   "fr": "Agoniste du GLP-1",
+   "en": "GLP-1 agonist"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, diarrhée, vomissements"
+   ],
+   "en": [
+    "Nausea, diarrhea, vomiting"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vérifier fréquence et produit. Surveiller hydratation et douleur abdominale intense"
+   ],
+   "en": [
+    "Check frequency and product. Monitor hydration and severe abdominal pain"
+   ]
+  }
+ },
+ {
+  "id": "glyburide",
+  "category": "endo",
+  "name": {
+   "fr": "Glyburide",
+   "en": "Glyburide"
+  },
+  "brands": [
+   "Diabeta"
+  ],
+  "drugClass": {
+   "fr": "Sulfonylurée",
+   "en": "Sulfonylurea"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hypoglycémie, prise de poids"
+   ],
+   "en": [
+    "Low blood glucose, weight gain"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie, prise alimentaire et signes de confusion"
+   ],
+   "en": [
+    "Glucose, food intake and confusion"
+   ]
+  }
+ },
+ {
+  "id": "glimepiride",
+  "category": "endo",
+  "name": {
+   "fr": "Glimépiride",
+   "en": "Glimepiride"
+  },
+  "brands": [
+   "Amaryl"
+  ],
+  "drugClass": {
+   "fr": "Sulfonylurée",
+   "en": "Sulfonylurea"
+  },
+  "why": {
+   "fr": [
+    "Diabète de type 2"
+   ],
+   "en": [
+    "Type 2 diabetes"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hypoglycémie, prise de poids"
+   ],
+   "en": [
+    "Low blood glucose, weight gain"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie, prise alimentaire et signes de confusion"
+   ],
+   "en": [
+    "Glucose, food intake and confusion"
+   ]
+  }
+ },
+ {
+  "id": "methylprednisolone",
+  "category": "endo",
+  "name": {
+   "fr": "Méthylprednisolone",
+   "en": "Methylprednisolone"
+  },
+  "brands": [
+   "Medrol"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde systémique",
+   "en": "Systemic corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Inflammation importante"
+   ],
+   "en": [
+    "Significant inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hyperglycémie, insomnie, infections"
+   ],
+   "en": [
+    "High glucose, insomnia, infections"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie, TA, infection et plan de sevrage si traitement prolongé"
+   ],
+   "en": [
+    "Glucose, BP, infection and taper plan with prolonged use"
+   ]
+  }
+ },
+ {
+  "id": "hydrocortisone",
+  "category": "endo",
+  "name": {
+   "fr": "Hydrocortisone",
+   "en": "Hydrocortisone"
+  },
+  "brands": [
+   "Cortef"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde systémique",
+   "en": "Systemic corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Inflammation importante"
+   ],
+   "en": [
+    "Significant inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hyperglycémie, insomnie, infections"
+   ],
+   "en": [
+    "High glucose, insomnia, infections"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie, TA, infection et plan de sevrage si traitement prolongé"
+   ],
+   "en": [
+    "Glucose, BP, infection and taper plan with prolonged use"
+   ]
+  }
+ },
+ {
+  "id": "prednisolone",
+  "category": "endo",
+  "name": {
+   "fr": "Prednisolone",
+   "en": "Prednisolone"
+  },
+  "brands": [
+   "Pediapred"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde systémique",
+   "en": "Systemic corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Inflammation importante"
+   ],
+   "en": [
+    "Significant inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Hyperglycémie, insomnie, infections"
+   ],
+   "en": [
+    "High glucose, insomnia, infections"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Glycémie, TA, infection et plan de sevrage si traitement prolongé"
+   ],
+   "en": [
+    "Glucose, BP, infection and taper plan with prolonged use"
+   ]
+  }
+ },
+ {
+  "id": "omeprazole",
+  "category": "gi",
+  "name": {
+   "fr": "Oméprazole",
+   "en": "Omeprazole"
+  },
+  "brands": [
+   "Losec"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la pompe à protons",
+   "en": "Proton pump inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Reflux gastro-œsophagien"
+   ],
+   "en": [
+    "Gastroesophageal reflux"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, diarrhée"
+   ],
+   "en": [
+    "Headache, diarrhea"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Évaluer le reflux et les selles. Ne pas écraser les granules gastrorésistants"
+   ],
+   "en": [
+    "Assess reflux and stools. Do not crush enteric-coated pellets"
+   ]
+  }
+ },
+ {
+  "id": "esomeprazole",
+  "category": "gi",
+  "name": {
+   "fr": "Ésoméprazole",
+   "en": "Esomeprazole"
+  },
+  "brands": [
+   "Nexium"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la pompe à protons",
+   "en": "Proton pump inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Reflux gastro-œsophagien"
+   ],
+   "en": [
+    "Gastroesophageal reflux"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, diarrhée"
+   ],
+   "en": [
+    "Headache, diarrhea"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Évaluer le reflux et les selles. Ne pas écraser les granules gastrorésistants"
+   ],
+   "en": [
+    "Assess reflux and stools. Do not crush enteric-coated pellets"
+   ]
+  }
+ },
+ {
+  "id": "lansoprazole",
+  "category": "gi",
+  "name": {
+   "fr": "Lansoprazole",
+   "en": "Lansoprazole"
+  },
+  "brands": [
+   "Prevacid"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la pompe à protons",
+   "en": "Proton pump inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Reflux gastro-œsophagien"
+   ],
+   "en": [
+    "Gastroesophageal reflux"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, diarrhée"
+   ],
+   "en": [
+    "Headache, diarrhea"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Évaluer le reflux et les selles. Ne pas écraser les granules gastrorésistants"
+   ],
+   "en": [
+    "Assess reflux and stools. Do not crush enteric-coated pellets"
+   ]
+  }
+ },
+ {
+  "id": "dexlansoprazole",
+  "category": "gi",
+  "name": {
+   "fr": "Dexlansoprazole",
+   "en": "Dexlansoprazole"
+  },
+  "brands": [
+   "Dexilant"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la pompe à protons",
+   "en": "Proton pump inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Reflux gastro-œsophagien"
+   ],
+   "en": [
+    "Gastroesophageal reflux"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, diarrhée"
+   ],
+   "en": [
+    "Headache, diarrhea"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Évaluer le reflux et les selles. Ne pas écraser les granules gastrorésistants"
+   ],
+   "en": [
+    "Assess reflux and stools. Do not crush enteric-coated pellets"
+   ]
+  }
+ },
+ {
+  "id": "rabeprazole",
+  "category": "gi",
+  "name": {
+   "fr": "Rabéprazole",
+   "en": "Rabeprazole"
+  },
+  "brands": [
+   "Pariet"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la pompe à protons",
+   "en": "Proton pump inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Reflux gastro-œsophagien"
+   ],
+   "en": [
+    "Gastroesophageal reflux"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, diarrhée"
+   ],
+   "en": [
+    "Headache, diarrhea"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Évaluer le reflux et les selles. Ne pas écraser les granules gastrorésistants"
+   ],
+   "en": [
+    "Assess reflux and stools. Do not crush enteric-coated pellets"
+   ]
+  }
+ },
+ {
+  "id": "diclofenac",
+  "category": "pain",
+  "name": {
+   "fr": "Diclofénac",
+   "en": "Diclofenac"
+  },
+  "brands": [
+   "Voltaren"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "celecoxib",
+  "category": "pain",
+  "name": {
+   "fr": "Célécoxib",
+   "en": "Celecoxib"
+  },
+  "brands": [
+   "Celebrex"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "meloxicam",
+  "category": "pain",
+  "name": {
+   "fr": "Méloxicam",
+   "en": "Meloxicam"
+  },
+  "brands": [
+   "Mobicox"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "indomethacin",
+  "category": "pain",
+  "name": {
+   "fr": "Indométacine",
+   "en": "Indomethacin"
+  },
+  "brands": [
+   "Indocid"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "ketoprofen",
+  "category": "pain",
+  "name": {
+   "fr": "Kétoprofène",
+   "en": "Ketoprofen"
+  },
+  "brands": [
+   "Orudis"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "piroxicam",
+  "category": "pain",
+  "name": {
+   "fr": "Piroxicam",
+   "en": "Piroxicam"
+  },
+  "brands": [
+   "Feldene"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "etodolac",
+  "category": "pain",
+  "name": {
+   "fr": "Étodolac",
+   "en": "Etodolac"
+  },
+  "brands": [
+   "Lodine"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "mefenamic-acid",
+  "category": "pain",
+  "name": {
+   "fr": "Acide méfénamique",
+   "en": "Mefenamic acid"
+  },
+  "brands": [
+   "Ponstan"
+  ],
+  "drugClass": {
+   "fr": "AINS",
+   "en": "NSAID"
+  },
+  "why": {
+   "fr": [
+    "Douleur et inflammation articulaires"
+   ],
+   "en": [
+    "Joint pain and inflammation"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Dyspepsie, saignement digestif, atteinte rénale"
+   ],
+   "en": [
+    "Indigestion, GI bleeding, kidney injury"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Reins, TA, selles noires, autres AINS et anticoagulants"
+   ],
+   "en": [
+    "Kidney function, BP, black stools, other NSAIDs and anticoagulants"
+   ]
+  }
+ },
+ {
+  "id": "sumatriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Sumatriptan",
+   "en": "Sumatriptan"
+  },
+  "brands": [
+   "Imitrex"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "rizatriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Rizatriptan",
+   "en": "Rizatriptan"
+  },
+  "brands": [
+   "Maxalt"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "zolmitriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Zolmitriptan",
+   "en": "Zolmitriptan"
+  },
+  "brands": [
+   "Zomig"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "eletriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Élétriptan",
+   "en": "Eletriptan"
+  },
+  "brands": [
+   "Relpax"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "naratriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Naratriptan",
+   "en": "Naratriptan"
+  },
+  "brands": [
+   "Amerge"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "almotriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Almotriptan",
+   "en": "Almotriptan"
+  },
+  "brands": [
+   "Axert"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "frovatriptan",
+  "category": "neuro",
+  "name": {
+   "fr": "Frovatriptan",
+   "en": "Frovatriptan"
+  },
+  "brands": [
+   "Frova"
+  ],
+  "drugClass": {
+   "fr": "Triptan",
+   "en": "Triptan"
+  },
+  "why": {
+   "fr": [
+    "Crise de migraine"
+   ],
+   "en": [
+    "Migraine attack"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Picotements, étourdissements, oppression"
+   ],
+   "en": [
+    "Tingling, dizziness, pressure sensation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA, antécédents vasculaires et autres triptans. Signaler toute douleur thoracique"
+   ],
+   "en": [
+    "BP, vascular history and other triptans. Report chest pain"
+   ]
+  }
+ },
+ {
+  "id": "carbamazepine",
+  "category": "neuro",
+  "name": {
+   "fr": "Carbamazépine",
+   "en": "Carbamazepine"
+  },
+  "brands": [
+   "Tegretol"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "oxcarbazepine",
+  "category": "neuro",
+  "name": {
+   "fr": "Oxcarbazépine",
+   "en": "Oxcarbazepine"
+  },
+  "brands": [
+   "Trileptal"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "lamotrigine",
+  "category": "neuro",
+  "name": {
+   "fr": "Lamotrigine",
+   "en": "Lamotrigine"
+  },
+  "brands": [
+   "Lamictal"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "topiramate",
+  "category": "neuro",
+  "name": {
+   "fr": "Topiramate",
+   "en": "Topiramate"
+  },
+  "brands": [
+   "Topamax"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "lacosamide",
+  "category": "neuro",
+  "name": {
+   "fr": "Lacosamide",
+   "en": "Lacosamide"
+  },
+  "brands": [
+   "Vimpat"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "brivaracetam",
+  "category": "neuro",
+  "name": {
+   "fr": "Brivaracétam",
+   "en": "Brivaracetam"
+  },
+  "brands": [
+   "Brivlera"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "perampanel",
+  "category": "neuro",
+  "name": {
+   "fr": "Pérampanel",
+   "en": "Perampanel"
+  },
+  "brands": [
+   "Fycompa"
+  ],
+  "drugClass": {
+   "fr": "Antiépileptique",
+   "en": "Antiseizure drug"
+  },
+  "why": {
+   "fr": [
+    "Prévention des crises épileptiques"
+   ],
+   "en": [
+    "Seizure prevention"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, étourdissements, troubles de coordination"
+   ],
+   "en": [
+    "Drowsiness, dizziness, coordination problems"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Fréquence des crises, chutes et interactions. Signaler toute nouvelle éruption"
+   ],
+   "en": [
+    "Seizure frequency, falls and interactions. Report any new rash"
+   ]
+  }
+ },
+ {
+  "id": "pramipexole",
+  "category": "neuro",
+  "name": {
+   "fr": "Pramipexole",
+   "en": "Pramipexole"
+  },
+  "brands": [
+   "Mirapex"
+  ],
+  "drugClass": {
+   "fr": "Agoniste dopaminergique",
+   "en": "Dopamine agonist"
+  },
+  "why": {
+   "fr": [
+    "Maladie de Parkinson"
+   ],
+   "en": [
+    "Parkinson disease"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, accès de sommeil, hypotension"
+   ],
+   "en": [
+    "Nausea, sudden sleep, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA debout, vigilance, chutes et comportements compulsifs"
+   ],
+   "en": [
+    "Standing BP, alertness, falls and compulsive behaviour"
+   ]
+  }
+ },
+ {
+  "id": "ropinirole",
+  "category": "neuro",
+  "name": {
+   "fr": "Ropinirole",
+   "en": "Ropinirole"
+  },
+  "brands": [
+   "Requip"
+  ],
+  "drugClass": {
+   "fr": "Agoniste dopaminergique",
+   "en": "Dopamine agonist"
+  },
+  "why": {
+   "fr": [
+    "Maladie de Parkinson"
+   ],
+   "en": [
+    "Parkinson disease"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, accès de sommeil, hypotension"
+   ],
+   "en": [
+    "Nausea, sudden sleep, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA debout, vigilance, chutes et comportements compulsifs"
+   ],
+   "en": [
+    "Standing BP, alertness, falls and compulsive behaviour"
+   ]
+  }
+ },
+ {
+  "id": "rotigotine",
+  "category": "neuro",
+  "name": {
+   "fr": "Rotigotine",
+   "en": "Rotigotine"
+  },
+  "brands": [
+   "Neupro"
+  ],
+  "drugClass": {
+   "fr": "Agoniste dopaminergique",
+   "en": "Dopamine agonist"
+  },
+  "why": {
+   "fr": [
+    "Maladie de Parkinson"
+   ],
+   "en": [
+    "Parkinson disease"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, accès de sommeil, hypotension"
+   ],
+   "en": [
+    "Nausea, sudden sleep, low BP"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA debout, vigilance, chutes et comportements compulsifs"
+   ],
+   "en": [
+    "Standing BP, alertness, falls and compulsive behaviour"
+   ]
+  }
+ },
+ {
+  "id": "rivastigmine",
+  "category": "neuro",
+  "name": {
+   "fr": "Rivastigmine",
+   "en": "Rivastigmine"
+  },
+  "brands": [
+   "Exelon"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la cholinestérase",
+   "en": "Cholinesterase inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Démence de type Alzheimer"
+   ],
+   "en": [
+    "Alzheimer dementia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, perte de poids, bradycardie"
+   ],
+   "en": [
+    "Nausea, weight loss, slow pulse"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls, poids, appétit et syncopes"
+   ],
+   "en": [
+    "Pulse, weight, appetite and fainting"
+   ]
+  }
+ },
+ {
+  "id": "galantamine",
+  "category": "neuro",
+  "name": {
+   "fr": "Galantamine",
+   "en": "Galantamine"
+  },
+  "brands": [
+   "Reminyl"
+  ],
+  "drugClass": {
+   "fr": "Inhibiteur de la cholinestérase",
+   "en": "Cholinesterase inhibitor"
+  },
+  "why": {
+   "fr": [
+    "Démence de type Alzheimer"
+   ],
+   "en": [
+    "Alzheimer dementia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, perte de poids, bradycardie"
+   ],
+   "en": [
+    "Nausea, weight loss, slow pulse"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Pouls, poids, appétit et syncopes"
+   ],
+   "en": [
+    "Pulse, weight, appetite and fainting"
+   ]
+  }
+ },
+ {
+  "id": "fluoxetine",
+  "category": "psych",
+  "name": {
+   "fr": "Fluoxétine",
+   "en": "Fluoxetine"
+  },
+  "brands": [
+   "Prozac"
+  ],
+  "drugClass": {
+   "fr": "ISRS",
+   "en": "SSRI"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, insomnie, dysfonction sexuelle"
+   ],
+   "en": [
+    "Nausea, insomnia, sexual dysfunction"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Humeur, idées suicidaires et interactions sérotoninergiques"
+   ],
+   "en": [
+    "Mood, suicidal thoughts and serotonergic interactions"
+   ]
+  }
+ },
+ {
+  "id": "paroxetine",
+  "category": "psych",
+  "name": {
+   "fr": "Paroxétine",
+   "en": "Paroxetine"
+  },
+  "brands": [
+   "Paxil"
+  ],
+  "drugClass": {
+   "fr": "ISRS",
+   "en": "SSRI"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, insomnie, dysfonction sexuelle"
+   ],
+   "en": [
+    "Nausea, insomnia, sexual dysfunction"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Humeur, idées suicidaires et interactions sérotoninergiques"
+   ],
+   "en": [
+    "Mood, suicidal thoughts and serotonergic interactions"
+   ]
+  }
+ },
+ {
+  "id": "fluvoxamine",
+  "category": "psych",
+  "name": {
+   "fr": "Fluvoxamine",
+   "en": "Fluvoxamine"
+  },
+  "brands": [
+   "Luvox"
+  ],
+  "drugClass": {
+   "fr": "ISRS",
+   "en": "SSRI"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, insomnie, dysfonction sexuelle"
+   ],
+   "en": [
+    "Nausea, insomnia, sexual dysfunction"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Humeur, idées suicidaires et interactions sérotoninergiques"
+   ],
+   "en": [
+    "Mood, suicidal thoughts and serotonergic interactions"
+   ]
+  }
+ },
+ {
+  "id": "amitriptyline",
+  "category": "psych",
+  "name": {
+   "fr": "Amitriptyline",
+   "en": "Amitriptyline"
+  },
+  "brands": [
+   "Elavil"
+  ],
+  "drugClass": {
+   "fr": "Antidépresseur tricyclique",
+   "en": "Tricyclic antidepressant"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Sécheresse buccale, constipation, somnolence"
+   ],
+   "en": [
+    "Dry mouth, constipation, drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA orthostatique, chutes, rétention urinaire et rythme cardiaque"
+   ],
+   "en": [
+    "Orthostatic BP, falls, urinary retention and heart rhythm"
+   ]
+  }
+ },
+ {
+  "id": "nortriptyline",
+  "category": "psych",
+  "name": {
+   "fr": "Nortriptyline",
+   "en": "Nortriptyline"
+  },
+  "brands": [
+   "Aventyl"
+  ],
+  "drugClass": {
+   "fr": "Antidépresseur tricyclique",
+   "en": "Tricyclic antidepressant"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Sécheresse buccale, constipation, somnolence"
+   ],
+   "en": [
+    "Dry mouth, constipation, drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA orthostatique, chutes, rétention urinaire et rythme cardiaque"
+   ],
+   "en": [
+    "Orthostatic BP, falls, urinary retention and heart rhythm"
+   ]
+  }
+ },
+ {
+  "id": "imipramine",
+  "category": "psych",
+  "name": {
+   "fr": "Imipramine",
+   "en": "Imipramine"
+  },
+  "brands": [
+   "Tofranil"
+  ],
+  "drugClass": {
+   "fr": "Antidépresseur tricyclique",
+   "en": "Tricyclic antidepressant"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Sécheresse buccale, constipation, somnolence"
+   ],
+   "en": [
+    "Dry mouth, constipation, drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA orthostatique, chutes, rétention urinaire et rythme cardiaque"
+   ],
+   "en": [
+    "Orthostatic BP, falls, urinary retention and heart rhythm"
+   ]
+  }
+ },
+ {
+  "id": "desipramine",
+  "category": "psych",
+  "name": {
+   "fr": "Désipramine",
+   "en": "Desipramine"
+  },
+  "brands": [
+   "Norpramin"
+  ],
+  "drugClass": {
+   "fr": "Antidépresseur tricyclique",
+   "en": "Tricyclic antidepressant"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Sécheresse buccale, constipation, somnolence"
+   ],
+   "en": [
+    "Dry mouth, constipation, drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA orthostatique, chutes, rétention urinaire et rythme cardiaque"
+   ],
+   "en": [
+    "Orthostatic BP, falls, urinary retention and heart rhythm"
+   ]
+  }
+ },
+ {
+  "id": "doxepin",
+  "category": "psych",
+  "name": {
+   "fr": "Doxépine",
+   "en": "Doxepin"
+  },
+  "brands": [
+   "Sinequan"
+  ],
+  "drugClass": {
+   "fr": "Antidépresseur tricyclique",
+   "en": "Tricyclic antidepressant"
+  },
+  "why": {
+   "fr": [
+    "Dépression"
+   ],
+   "en": [
+    "Depression"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Sécheresse buccale, constipation, somnolence"
+   ],
+   "en": [
+    "Dry mouth, constipation, drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "TA orthostatique, chutes, rétention urinaire et rythme cardiaque"
+   ],
+   "en": [
+    "Orthostatic BP, falls, urinary retention and heart rhythm"
+   ]
+  }
+ },
+ {
+  "id": "aripiprazole",
+  "category": "psych",
+  "name": {
+   "fr": "Aripiprazole",
+   "en": "Aripiprazole"
+  },
+  "brands": [
+   "Abilify"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "paliperidone",
+  "category": "psych",
+  "name": {
+   "fr": "Palipéridone",
+   "en": "Paliperidone"
+  },
+  "brands": [
+   "Invega"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "lurasidone",
+  "category": "psych",
+  "name": {
+   "fr": "Lurasidone",
+   "en": "Lurasidone"
+  },
+  "brands": [
+   "Latuda"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "ziprasidone",
+  "category": "psych",
+  "name": {
+   "fr": "Ziprasidone",
+   "en": "Ziprasidone"
+  },
+  "brands": [
+   "Zeldox"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "asenapine",
+  "category": "psych",
+  "name": {
+   "fr": "Asénapine",
+   "en": "Asenapine"
+  },
+  "brands": [
+   "Saphris"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "brexpiprazole",
+  "category": "psych",
+  "name": {
+   "fr": "Brexpiprazole",
+   "en": "Brexpiprazole"
+  },
+  "brands": [
+   "Rexulti"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "cariprazine",
+  "category": "psych",
+  "name": {
+   "fr": "Cariprazine",
+   "en": "Cariprazine"
+  },
+  "brands": [
+   "Vraylar"
+  ],
+  "drugClass": {
+   "fr": "Antipsychotique atypique",
+   "en": "Atypical antipsychotic"
+  },
+  "why": {
+   "fr": [
+    "Schizophrénie"
+   ],
+   "en": [
+    "Schizophrenia"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Agitation motrice, somnolence, effets métaboliques"
+   ],
+   "en": [
+    "Restlessness, drowsiness, metabolic effects"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Poids, glycémie et mouvements anormaux. Urgence si fièvre avec rigidité"
+   ],
+   "en": [
+    "Weight, glucose and abnormal movements. Fever with rigidity is an emergency"
+   ]
+  }
+ },
+ {
+  "id": "diazepam",
+  "category": "psych",
+  "name": {
+   "fr": "Diazépam",
+   "en": "Diazepam"
+  },
+  "brands": [
+   "Valium"
+  ],
+  "drugClass": {
+   "fr": "Benzodiazépine",
+   "en": "Benzodiazepine"
+  },
+  "why": {
+   "fr": [
+    "Anxiété à court terme"
+   ],
+   "en": [
+    "Short-term anxiety relief"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, confusion, dépendance"
+   ],
+   "en": [
+    "Drowsiness, confusion, dependence"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vigilance, respiration et chutes. Risque accru avec les opioïdes"
+   ],
+   "en": [
+    "Alertness, breathing and falls. Increased risk with opioids"
+   ]
+  }
+ },
+ {
+  "id": "alprazolam",
+  "category": "psych",
+  "name": {
+   "fr": "Alprazolam",
+   "en": "Alprazolam"
+  },
+  "brands": [
+   "Xanax"
+  ],
+  "drugClass": {
+   "fr": "Benzodiazépine",
+   "en": "Benzodiazepine"
+  },
+  "why": {
+   "fr": [
+    "Anxiété à court terme"
+   ],
+   "en": [
+    "Short-term anxiety relief"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, confusion, dépendance"
+   ],
+   "en": [
+    "Drowsiness, confusion, dependence"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vigilance, respiration et chutes. Risque accru avec les opioïdes"
+   ],
+   "en": [
+    "Alertness, breathing and falls. Increased risk with opioids"
+   ]
+  }
+ },
+ {
+  "id": "bromazepam",
+  "category": "psych",
+  "name": {
+   "fr": "Bromazépam",
+   "en": "Bromazepam"
+  },
+  "brands": [
+   "Lectopam"
+  ],
+  "drugClass": {
+   "fr": "Benzodiazépine",
+   "en": "Benzodiazepine"
+  },
+  "why": {
+   "fr": [
+    "Anxiété à court terme"
+   ],
+   "en": [
+    "Short-term anxiety relief"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Somnolence, confusion, dépendance"
+   ],
+   "en": [
+    "Drowsiness, confusion, dependence"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Vigilance, respiration et chutes. Risque accru avec les opioïdes"
+   ],
+   "en": [
+    "Alertness, breathing and falls. Increased risk with opioids"
+   ]
+  }
+ },
+ {
+  "id": "cetirizine",
+  "category": "resp",
+  "name": {
+   "fr": "Cétirizine",
+   "en": "Cetirizine"
+  },
+  "brands": [
+   "Reactine"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "loratadine",
+  "category": "resp",
+  "name": {
+   "fr": "Loratadine",
+   "en": "Loratadine"
+  },
+  "brands": [
+   "Claritin"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "desloratadine",
+  "category": "resp",
+  "name": {
+   "fr": "Desloratadine",
+   "en": "Desloratadine"
+  },
+  "brands": [
+   "Aerius"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "fexofenadine",
+  "category": "resp",
+  "name": {
+   "fr": "Fexofénadine",
+   "en": "Fexofenadine"
+  },
+  "brands": [
+   "Allegra"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "bilastine",
+  "category": "resp",
+  "name": {
+   "fr": "Bilastine",
+   "en": "Bilastine"
+  },
+  "brands": [
+   "Blexten"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "rupatadine",
+  "category": "resp",
+  "name": {
+   "fr": "Rupatadine",
+   "en": "Rupatadine"
+  },
+  "brands": [
+   "Rupall"
+  ],
+  "drugClass": {
+   "fr": "Antihistaminique H1",
+   "en": "H1 antihistamine"
+  },
+  "why": {
+   "fr": [
+    "Rhinite allergique"
+   ],
+   "en": [
+    "Allergic rhinitis"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Céphalées, fatigue, somnolence possible"
+   ],
+   "en": [
+    "Headache, fatigue, possible drowsiness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Symptômes nasaux, vigilance et autres antihistaminiques"
+   ],
+   "en": [
+    "Nasal symptoms, alertness and other antihistamines"
+   ]
+  }
+ },
+ {
+  "id": "budesonide",
+  "category": "resp",
+  "name": {
+   "fr": "Budésonide",
+   "en": "Budesonide"
+  },
+  "brands": [
+   "Pulmicort"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde inhalé",
+   "en": "Inhaled corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Traitement de fond de l’asthme"
+   ],
+   "en": [
+    "Asthma maintenance"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Candidose buccale, voix rauque"
+   ],
+   "en": [
+    "Oral thrush, hoarseness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Technique et rinçage de bouche après inhalation. Aucun soulagement immédiat"
+   ],
+   "en": [
+    "Technique and mouth rinsing after inhalation. No immediate relief"
+   ]
+  }
+ },
+ {
+  "id": "ciclesonide",
+  "category": "resp",
+  "name": {
+   "fr": "Ciclésonide",
+   "en": "Ciclesonide"
+  },
+  "brands": [
+   "Alvesco"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde inhalé",
+   "en": "Inhaled corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Traitement de fond de l’asthme"
+   ],
+   "en": [
+    "Asthma maintenance"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Candidose buccale, voix rauque"
+   ],
+   "en": [
+    "Oral thrush, hoarseness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Technique et rinçage de bouche après inhalation. Aucun soulagement immédiat"
+   ],
+   "en": [
+    "Technique and mouth rinsing after inhalation. No immediate relief"
+   ]
+  }
+ },
+ {
+  "id": "beclomethasone",
+  "category": "resp",
+  "name": {
+   "fr": "Béclométasone",
+   "en": "Beclomethasone"
+  },
+  "brands": [
+   "Qvar"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde inhalé",
+   "en": "Inhaled corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Traitement de fond de l’asthme"
+   ],
+   "en": [
+    "Asthma maintenance"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Candidose buccale, voix rauque"
+   ],
+   "en": [
+    "Oral thrush, hoarseness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Technique et rinçage de bouche après inhalation. Aucun soulagement immédiat"
+   ],
+   "en": [
+    "Technique and mouth rinsing after inhalation. No immediate relief"
+   ]
+  }
+ },
+ {
+  "id": "mometasone",
+  "category": "resp",
+  "name": {
+   "fr": "Mométasone",
+   "en": "Mometasone"
+  },
+  "brands": [
+   "Asmanex"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde inhalé",
+   "en": "Inhaled corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Traitement de fond de l’asthme"
+   ],
+   "en": [
+    "Asthma maintenance"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Candidose buccale, voix rauque"
+   ],
+   "en": [
+    "Oral thrush, hoarseness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Technique et rinçage de bouche après inhalation. Aucun soulagement immédiat"
+   ],
+   "en": [
+    "Technique and mouth rinsing after inhalation. No immediate relief"
+   ]
+  }
+ },
+ {
+  "id": "fluticasone-propionate",
+  "category": "resp",
+  "name": {
+   "fr": "Propionate de fluticasone",
+   "en": "Fluticasone propionate"
+  },
+  "brands": [
+   "Flovent"
+  ],
+  "drugClass": {
+   "fr": "Corticostéroïde inhalé",
+   "en": "Inhaled corticosteroid"
+  },
+  "why": {
+   "fr": [
+    "Traitement de fond de l’asthme"
+   ],
+   "en": [
+    "Asthma maintenance"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Candidose buccale, voix rauque"
+   ],
+   "en": [
+    "Oral thrush, hoarseness"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Technique et rinçage de bouche après inhalation. Aucun soulagement immédiat"
+   ],
+   "en": [
+    "Technique and mouth rinsing after inhalation. No immediate relief"
+   ]
+  }
+ },
+ {
+  "id": "cefazolin",
+  "category": "infection",
+  "name": {
+   "fr": "Céfazoline",
+   "en": "Cefazolin"
+  },
+  "brands": [
+   "Ancef"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "cefuroxime",
+  "category": "infection",
+  "name": {
+   "fr": "Céfuroxime",
+   "en": "Cefuroxime"
+  },
+  "brands": [
+   "Zinacef"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "cefixime",
+  "category": "infection",
+  "name": {
+   "fr": "Céfixime",
+   "en": "Cefixime"
+  },
+  "brands": [
+   "Suprax"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "ceftazidime",
+  "category": "infection",
+  "name": {
+   "fr": "Ceftazidime",
+   "en": "Ceftazidime"
+  },
+  "brands": [
+   "Fortaz"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "cefepime",
+  "category": "infection",
+  "name": {
+   "fr": "Céfépime",
+   "en": "Cefepime"
+  },
+  "brands": [
+   "Maxipime"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "cefadroxil",
+  "category": "infection",
+  "name": {
+   "fr": "Céfadroxil",
+   "en": "Cefadroxil"
+  },
+  "brands": [
+   "Duricef"
+  ],
+  "drugClass": {
+   "fr": "Céphalosporine",
+   "en": "Cephalosporin"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, éruption, anaphylaxie possible"
+   ],
+   "en": [
+    "Diarrhea, rash, possible anaphylaxis"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Allergies aux bêta-lactamines, cultures, reins et diarrhée sévère"
+   ],
+   "en": [
+    "Beta-lactam allergies, cultures, kidney function and severe diarrhea"
+   ]
+  }
+ },
+ {
+  "id": "levofloxacin",
+  "category": "infection",
+  "name": {
+   "fr": "Lévofloxacine",
+   "en": "Levofloxacin"
+  },
+  "brands": [
+   "Levaquin"
+  ],
+  "drugClass": {
+   "fr": "Fluoroquinolone",
+   "en": "Fluoroquinolone"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, tendinopathie, neuropathie"
+   ],
+   "en": [
+    "Nausea, tendon injury, neuropathy"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et intervalle QT. Signaler douleur tendineuse ou engourdissement"
+   ],
+   "en": [
+    "Interactions and QT interval. Report tendon pain or numbness"
+   ]
+  }
+ },
+ {
+  "id": "moxifloxacin",
+  "category": "infection",
+  "name": {
+   "fr": "Moxifloxacine",
+   "en": "Moxifloxacin"
+  },
+  "brands": [
+   "Avelox"
+  ],
+  "drugClass": {
+   "fr": "Fluoroquinolone",
+   "en": "Fluoroquinolone"
+  },
+  "why": {
+   "fr": [
+    "Infections bactériennes sensibles"
+   ],
+   "en": [
+    "Susceptible bacterial infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Nausées, tendinopathie, neuropathie"
+   ],
+   "en": [
+    "Nausea, tendon injury, neuropathy"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions et intervalle QT. Signaler douleur tendineuse ou engourdissement"
+   ],
+   "en": [
+    "Interactions and QT interval. Report tendon pain or numbness"
+   ]
+  }
+ },
+ {
+  "id": "clarithromycin",
+  "category": "infection",
+  "name": {
+   "fr": "Clarithromycine",
+   "en": "Clarithromycin"
+  },
+  "brands": [
+   "Biaxin"
+  ],
+  "drugClass": {
+   "fr": "Macrolide",
+   "en": "Macrolide"
+  },
+  "why": {
+   "fr": [
+    "Infections respiratoires sensibles"
+   ],
+   "en": [
+    "Susceptible respiratory infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, nausées, allongement du QT"
+   ],
+   "en": [
+    "Diarrhea, nausea, QT prolongation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions avec statines et médicaments qui prolongent le QT"
+   ],
+   "en": [
+    "Interactions with statins and QT-prolonging drugs"
+   ]
+  }
+ },
+ {
+  "id": "erythromycin",
+  "category": "infection",
+  "name": {
+   "fr": "Érythromycine",
+   "en": "Erythromycin"
+  },
+  "brands": [
+   "Erythrocin"
+  ],
+  "drugClass": {
+   "fr": "Macrolide",
+   "en": "Macrolide"
+  },
+  "why": {
+   "fr": [
+    "Infections respiratoires sensibles"
+   ],
+   "en": [
+    "Susceptible respiratory infections"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Diarrhée, nausées, allongement du QT"
+   ],
+   "en": [
+    "Diarrhea, nausea, QT prolongation"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Interactions avec statines et médicaments qui prolongent le QT"
+   ],
+   "en": [
+    "Interactions with statins and QT-prolonging drugs"
+   ]
+  }
+ },
+ {
+  "id": "solifenacin",
+  "category": "other",
+  "name": {
+   "fr": "Solifénacine",
+   "en": "Solifenacin"
+  },
+  "brands": [
+   "Vesicare"
+  ],
+  "drugClass": {
+   "fr": "Antimuscarinique urinaire",
+   "en": "Urinary antimuscarinic"
+  },
+  "why": {
+   "fr": [
+    "Vessie hyperactive"
+   ],
+   "en": [
+    "Overactive bladder"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Constipation, sécheresse buccale, rétention urinaire"
+   ],
+   "en": [
+    "Constipation, dry mouth, urinary retention"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Mictions, transit, confusion et charge anticholinergique"
+   ],
+   "en": [
+    "Voiding, bowel function, confusion and anticholinergic burden"
+   ]
+  }
+ },
+ {
+  "id": "tolterodine",
+  "category": "other",
+  "name": {
+   "fr": "Toltérodine",
+   "en": "Tolterodine"
+  },
+  "brands": [
+   "Detrol"
+  ],
+  "drugClass": {
+   "fr": "Antimuscarinique urinaire",
+   "en": "Urinary antimuscarinic"
+  },
+  "why": {
+   "fr": [
+    "Vessie hyperactive"
+   ],
+   "en": [
+    "Overactive bladder"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Constipation, sécheresse buccale, rétention urinaire"
+   ],
+   "en": [
+    "Constipation, dry mouth, urinary retention"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Mictions, transit, confusion et charge anticholinergique"
+   ],
+   "en": [
+    "Voiding, bowel function, confusion and anticholinergic burden"
+   ]
+  }
+ },
+ {
+  "id": "fesoterodine",
+  "category": "other",
+  "name": {
+   "fr": "Fésotérodine",
+   "en": "Fesoterodine"
+  },
+  "brands": [
+   "Toviaz"
+  ],
+  "drugClass": {
+   "fr": "Antimuscarinique urinaire",
+   "en": "Urinary antimuscarinic"
+  },
+  "why": {
+   "fr": [
+    "Vessie hyperactive"
+   ],
+   "en": [
+    "Overactive bladder"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Constipation, sécheresse buccale, rétention urinaire"
+   ],
+   "en": [
+    "Constipation, dry mouth, urinary retention"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Mictions, transit, confusion et charge anticholinergique"
+   ],
+   "en": [
+    "Voiding, bowel function, confusion and anticholinergic burden"
+   ]
+  }
+ },
+ {
+  "id": "darifenacin",
+  "category": "other",
+  "name": {
+   "fr": "Darifénacine",
+   "en": "Darifenacin"
+  },
+  "brands": [
+   "Enablex"
+  ],
+  "drugClass": {
+   "fr": "Antimuscarinique urinaire",
+   "en": "Urinary antimuscarinic"
+  },
+  "why": {
+   "fr": [
+    "Vessie hyperactive"
+   ],
+   "en": [
+    "Overactive bladder"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Constipation, sécheresse buccale, rétention urinaire"
+   ],
+   "en": [
+    "Constipation, dry mouth, urinary retention"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Mictions, transit, confusion et charge anticholinergique"
+   ],
+   "en": [
+    "Voiding, bowel function, confusion and anticholinergic burden"
+   ]
+  }
+ },
+ {
+  "id": "trospium",
+  "category": "other",
+  "name": {
+   "fr": "Trospium",
+   "en": "Trospium"
+  },
+  "brands": [
+   "Trosec"
+  ],
+  "drugClass": {
+   "fr": "Antimuscarinique urinaire",
+   "en": "Urinary antimuscarinic"
+  },
+  "why": {
+   "fr": [
+    "Vessie hyperactive"
+   ],
+   "en": [
+    "Overactive bladder"
+   ]
+  },
+  "sideEffects": {
+   "fr": [
+    "Constipation, sécheresse buccale, rétention urinaire"
+   ],
+   "en": [
+    "Constipation, dry mouth, urinary retention"
+   ]
+  },
+  "watch": {
+   "fr": [
+    "Mictions, transit, confusion et charge anticholinergique"
+   ],
+   "en": [
+    "Voiding, bowel function, confusion and anticholinergic burden"
    ]
   }
  }

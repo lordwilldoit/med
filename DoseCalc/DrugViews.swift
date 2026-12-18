@@ -22,117 +22,121 @@ struct DrugListView: View {
         return q.isEmpty ? store.drugs : store.drugs.filter { $0.searchText.contains(q) }
     }
 
+    var personal = false
+    @AppStorage("savedCards") private var saved = ""
+    @State private var onlySaved = false
+    private var picks: [Drug] {
+        let ids = Set(saved.split(separator: ",").map(String.init))
+        return filtered.filter { !onlySaved || ids.contains($0.id) }
+    }
     var body: some View {
         NavigationStack {
-            List {
-                if category == nil {
-                    Section(lang.t("Mes médicaments", "My medications")) {
+            ScrollView {
+                LazyVStack(alignment: .leading, spacing: 12) {
+                    HStack {
+                        Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
+                        TextField(lang.t("Nom, marque ou classe","Name, brand or class"), text: $query)
+                            .autocorrectionDisabled()
+                        if !query.isEmpty { Button { query = "" } label: { Image(systemName: "xmark.circle.fill") } }
+                    }.padding(14).background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 16))
+                    if personal {
+                        Button { editing = CustomDrug() } label: {
+                            Label(lang.t("Ajouter un médicament","Add medication"), systemImage: "plus.circle.fill")
+                                .frame(maxWidth: .infinity).padding(10)
+                        }.buttonStyle(.borderedProminent)
                         ForEach(filteredCustom) { d in
                             NavigationLink(value: d) {
-                                DrugRow(name: d.name, subtitle: d.drugClass, icon: "person.crop.circle")
-                            }
+                                DrugRow(name: d.name, subtitle: d.drugClass, icon: "person.fill")
+                            }.buttonStyle(.plain)
                         }
-                        if query.isEmpty {
-                            Button {
-                                editing = CustomDrug()
-                            } label: {
-                                Label(lang.t("Ajouter un médicament", "Add a medication"), systemImage: "plus.circle.fill")
-                            }
+                        if filteredCustom.isEmpty {
+                            Text(lang.t("Aucune fiche personnelle à afficher.","No personal cards to display.")).foregroundStyle(.secondary)
                         }
-                    }
-                }
-
-                if !query.isEmpty || category != nil {
-                    Section {
-                        ForEach(filtered) { d in
-                            NavigationLink(value: d) { row(d) }
-                        }
-                    }
-                    if filtered.isEmpty && filteredCustom.isEmpty {
-                        Text(lang.t("Aucun résultat. Tu peux l'ajouter dans « Mes médicaments ».",
-                                    "No results. You can add it under \"My medications\"."))
-                            .foregroundStyle(.secondary)
-                    }
-                } else {
-                    ForEach(DrugCategory.allCases) { c in
-                        let drugs = filtered.filter { $0.category == c }
-                        if !drugs.isEmpty {
-                            Section(c.title(lang)) {
-                                ForEach(drugs) { d in
-                                    NavigationLink(value: d) { row(d) }
-                                }
-                            }
+                    } else {
+                        filters
+                        Text("\(picks.count) " + lang.t("médicaments","medications"))
+                            .font(.subheadline.bold()).foregroundStyle(.secondary)
+                        if picks.isEmpty { Text(lang.t("Aucun résultat","No results")) }
+                        ForEach(picks) { d in
+                            HStack {
+                                NavigationLink(value: d) { row(d) }.buttonStyle(.plain)
+                                Button {
+                                    var ids = Set(saved.split(separator: ",").map(String.init))
+                                    if !ids.insert(d.id).inserted { ids.remove(d.id) }
+                                    saved = ids.sorted().joined(separator: ",")
+                                } label: {
+                                    Image(systemName: saved.split(separator: ",").contains(Substring(d.id)) ? "bookmark.fill" : "bookmark")
+                                        .frame(width: 42,height: 48)
+                                }.accessibilityLabel(lang.t("Favori","Bookmark"))
+                            }.padding(.trailing, 5).background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
                         }
                     }
-                }
-
-                Section {
-                    Text(lang.t("Résumé pour l'étude. Vérifie toujours avec la FADM, le pharmacien ou une monographie (ex. Vigilance Santé, CPS) avant d'administrer.",
-                                "Study summary. Always check the MAR, the pharmacist or a drug monograph (e.g. Vigilance, CPS) before giving any medication."))
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                }
+                }.padding()
             }
-            .searchable(text: $query, prompt: lang.t("Nom, marque ou classe", "Name, brand or class"))
-            .autocorrectionDisabled()
-            .navigationTitle(lang.t("Médicaments", "Medications"))
+            .scrollDismissesKeyboard(.immediately)
+            .background(Color(uiColor: .systemGroupedBackground))
+            .navigationTitle(personal ? lang.t("Mes médicaments","My medications") : lang.t("Répertoire","Library"))
             .navigationDestination(for: Drug.self) { DrugDetailView(drug: $0, lang: lang) }
-            .navigationDestination(for: CustomDrug.self) { d in
-                CustomDrugDetailView(drugID: d.id, store: store, lang: lang)
+            .navigationDestination(for: CustomDrug.self) { d in CustomDrugDetailView(drugID: d.id, store: store, lang: lang) }
+            .toolbar { ToolbarItem(placement: .navigationBarTrailing) { LangPicker() } }
+            .sheet(item: $editing) { d in CustomDrugForm(drug: d, store: store, lang: lang) }
+        }
+    }
+    private var filters: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack {
+                chip(lang.t("Tous","All"), category == nil && !onlySaved) { category = nil; onlySaved = false }
+                chip(lang.t("Favoris","Saved"), onlySaved) { category = nil; onlySaved = true }
+                ForEach(DrugCategory.allCases) { c in
+                    chip(c.title(lang), category == c) { category = c; onlySaved = false }
+                }
             }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) { categoryMenu }
-                ToolbarItem(placement: .navigationBarTrailing) { LangPicker() }
-            }
-            .sheet(item: $editing) { d in
-                CustomDrugForm(drug: d, store: store, lang: lang)
-            }
+        }
+    }
+    private func chip(_ title: String, _ active: Bool, _ action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title).font(.subheadline.bold()).padding(.horizontal, 16).padding(.vertical, 11)
+                .foregroundColor(active ? .white : .primary)
+                .background(active ? Color.indigo : Color(uiColor: .secondarySystemGroupedBackground), in: Capsule())
         }
     }
 
     private func row(_ d: Drug) -> some View {
         DrugRow(name: d.name.text(lang),
-                subtitle: d.brands.isEmpty ? d.drugClass.text(lang) : d.brands.joined(separator: ", "),
+                subtitle: d.brands.isEmpty ? d.drugClass.text(lang) : d.brands.joined(separator: ", ") + " · " + d.drugClass.text(lang),
                 icon: d.category.icon)
     }
 
-    private var categoryMenu: some View {
-        Menu {
-            Button {
-                category = nil
-            } label: {
-                if category == nil { Label(lang.t("Toutes", "All"), systemImage: "checkmark") } else { Text(lang.t("Toutes", "All")) }
-            }
-            ForEach(DrugCategory.allCases) { c in
-                Button {
-                    category = c
-                } label: {
-                    if category == c { Label(c.title(lang), systemImage: "checkmark") } else { Text(c.title(lang)) }
-                }
-            }
-        } label: {
-            Image(systemName: category == nil ? "line.3.horizontal.decrease.circle" : "line.3.horizontal.decrease.circle.fill")
-        }
-    }
 }
 
 struct DrugRow: View {
     let name: String
     let subtitle: String
     let icon: String
+    private var accent: Color {
+        switch icon {
+        case "heart", "drop": return .pink
+        case "brain", "moon.zzz": return .purple
+        case "bandage", "syringe": return .orange
+        case "lungs", "leaf": return .teal
+        default: return .blue
+        }
+    }
 
     var body: some View {
         HStack(spacing: 12) {
             Image(systemName: icon)
-                .foregroundStyle(.tint)
-                .frame(width: 24)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(name).font(.body.weight(.medium))
+                .font(.headline)
+                .foregroundStyle(accent)
+                .frame(width: 40, height: 40)
+                .background(accent.opacity(0.12), in: RoundedRectangle(cornerRadius: 12))
+            VStack(alignment: .leading, spacing: 4) {
+                Text(name).font(.headline).padding(.top, 4)
                 if !subtitle.isEmpty {
-                    Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                    Text(subtitle).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
                 }
             }
-        }
+        }.padding(14).frame(maxWidth: .infinity, alignment: .leading).background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
     }
 }
 
@@ -150,13 +154,13 @@ struct DrugInfoSections: View {
     var body: some View {
         Section {
             VStack(alignment: .leading, spacing: 4) {
-                Text(name).font(.title2.bold())
+                Label(name, systemImage: "pills.fill").font(.title.bold())
                 if !brands.isEmpty {
-                    Text(brands).foregroundStyle(.secondary)
+                    Text(brands).foregroundColor(.white.opacity(0.9))
                 }
             }
-            .padding(.vertical, 4)
-        }
+            .padding(.vertical, 16).foregroundColor(.white)
+        }.listRowBackground(LinearGradient(colors: [.indigo, Color(red: 0.16, green: 0.24, blue: 0.54)], startPoint: .leading, endPoint: .trailing))
         if !drugClass.isEmpty {
             Section(lang.t("Classe", "Class")) {
                 Text(drugClass)
@@ -170,14 +174,12 @@ struct DrugInfoSections: View {
     @ViewBuilder
     private func bullets(_ title: String, _ items: [String], icon: String, color: Color) -> some View {
         if !items.isEmpty {
-            Section(title) {
+            Section {
                 ForEach(items.indices, id: \.self) { i in
-                    Label {
-                        Text(items[i])
-                    } icon: {
-                        Image(systemName: icon).foregroundStyle(color)
-                    }
+                    Text(items[i]).padding(.vertical, 2)
                 }
+            } header: {
+                Label(title, systemImage: icon).font(.headline).foregroundStyle(color).textCase(nil)
             }
         }
     }
@@ -197,8 +199,8 @@ struct DrugDetailView: View {
                              sideEffects: drug.sideEffects.items(lang),
                              watch: drug.watch.items(lang))
             Section {
-                Text(lang.t("Résumé des effets les plus courants ou importants, pas une liste complète. Vérifie avec la FADM et le pharmacien.",
-                            "Summary of the most common or important effects, not a complete list. Check the MAR and the pharmacist."))
+                Text(lang.t("Étude seulement. Certaines fiches résument la classe. Marques et formulations variables. Vérifie avec la FADM et le pharmacien.",
+                            "Study only. Some cards summarize the drug class. Brands and formulations vary. Check the MAR and the pharmacist."))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }

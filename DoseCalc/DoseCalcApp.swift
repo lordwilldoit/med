@@ -14,16 +14,48 @@ struct ContentView: View {
     var body: some View {
         TabView {
             DrugListView(lang: lang)
-                .tabItem { Label(lang.t("Médicaments", "Meds"), systemImage: "book.closed") }
-            OnHandView(lang: lang)
-                .tabItem { Label(lang.t("Comprimés", "Tablets"), systemImage: "pills") }
-            WeightView(lang: lang)
-                .tabItem { Label(lang.t("Poids", "Weight"), systemImage: "scalemass") }
-            IVView(lang: lang)
-                .tabItem { Label("IV", systemImage: "drop") }
-            ConvertView(lang: lang)
-                .tabItem { Label(lang.t("Conversions", "Convert"), systemImage: "arrow.left.arrow.right") }
+                .tabItem { Label(lang.t("Répertoire", "Library"), systemImage: "books.vertical.fill") }
+            DrugListView(lang: lang, personal: true)
+                .tabItem { Label(lang.t("Mes fiches", "My cards"), systemImage: "rectangle.stack.person.crop.fill") }
+            StudyTools(lang: lang)
+                .tabItem { Label(lang.t("Calculs", "Calculators"), systemImage: "function") }
+        }.tint(.indigo)
+    }
+}
+
+struct StudyTools: View {
+    let lang: Lang
+    @State private var selection = 0
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                ForEach(0..<4, id: \.self) { i in
+                    Button {
+                        hideKeyboard()
+                        selection = i
+                    } label: {
+                        VStack(spacing: 6) {
+                            Image(systemName: ["pills.fill","scalemass.fill","drop.fill","arrow.left.arrow.right"][i])
+                            Text([lang.t("Dose","Dose"),lang.t("Poids","Weight"),"IV",lang.t("Unités","Units")][i]).font(.caption.bold())
+                        }
+                        .frame(maxWidth: .infinity).padding(.vertical, 12)
+                        .foregroundColor(selection == i ? .white : .primary)
+                        .background(selection == i ? Color.indigo : Color.secondary.opacity(0.09), in: RoundedRectangle(cornerRadius: 16))
+                    }
+                }
+            }.padding(.horizontal).padding(.vertical, 8)
+            ZStack {
+                OnHandView(lang: lang).toolVisible(selection == 0)
+                WeightView(lang: lang).toolVisible(selection == 1)
+                IVView(lang: lang).toolVisible(selection == 2)
+                ConvertView(lang: lang).toolVisible(selection == 3)
+            }
         }
+    }
+}
+private extension View {
+    func toolVisible(_ visible: Bool) -> some View {
+        opacity(visible ? 1 : 0).allowsHitTesting(visible).accessibilityHidden(!visible)
     }
 }
 

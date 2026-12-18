@@ -40,6 +40,8 @@ struct CalcScreen<Content: View>: View {
                         .foregroundStyle(.secondary)
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(Color.indigo.opacity(0.06))
             .scrollDismissesKeyboard(.interactively)
             .navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)
@@ -97,8 +99,10 @@ struct ResultSection: View {
     var body: some View {
         Section(lang.t("Résultat", "Result")) {
             Text(main)
-                .font(.title2.bold())
-                .foregroundStyle(.tint)
+                .font(.largeTitle.bold().monospacedDigit())
+                .foregroundColor(.white)
+                .padding(.vertical, 14)
+                .listRowBackground(Color.indigo)
             ForEach(extra.indices, id: \.self) { i in
                 Text(extra[i]).font(.headline)
             }
