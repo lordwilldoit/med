@@ -186,6 +186,7 @@ struct DrugInfoSections: View {
 }
 
 struct DrugDetailView: View {
+    @AppStorage("recent") private var recent = ""
     let drug: Drug
     let lang: Lang
 
@@ -198,12 +199,18 @@ struct DrugDetailView: View {
                              why: drug.why.items(lang),
                              sideEffects: drug.sideEffects.items(lang),
                              watch: drug.watch.items(lang))
+            Flags(drug:drug,lang:lang)
             Section {
                 Text(lang.t("Étude seulement. Certaines fiches résument la classe. Marques et formulations variables. Vérifie avec la FADM et le pharmacien.",
                             "Study only. Some cards summarize the drug class. Brands and formulations vary. Check the MAR and the pharmacist."))
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }
+        }
+        .onAppear {
+            var history = recent.split(separator:",").map(String.init).filter { $0 != drug.id }
+            history.insert(drug.id,at:0)
+            recent = history.prefix(8).joined(separator:",")
         }
         .navigationTitle(drug.name.text(lang))
         .navigationBarTitleDisplayMode(.inline)

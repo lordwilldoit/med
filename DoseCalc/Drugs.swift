@@ -26,7 +26,7 @@ enum DrugCategory: String, Codable, CaseIterable, Identifiable {
         case .neuro: return lang.t("Neurologie", "Neurology")
         case .psych: return lang.t("Santé mentale et sommeil", "Mental health & sleep")
         case .resp: return lang.t("Respiratoire", "Breathing")
-        case .infection: return lang.t("Antibiotiques", "Antibiotics")
+        case .infection: return lang.t("Anti-infectieux", "Anti-infectives")
         case .vitamins: return lang.t("Vitamines et minéraux", "Vitamins & minerals")
         case .other: return lang.t("Autres", "Other")
         }
@@ -61,7 +61,7 @@ struct Drug: Codable, Identifiable, Hashable {
 
     /// Lowercased text without accents, used for search in both languages.
     var searchText: String {
-        ([name.fr, name.en, drugClass.fr, drugClass.en] + brands)
+        ([id, name.fr, name.en, drugClass.fr, drugClass.en] + brands)
             .joined(separator: " ")
             .folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)
     }
@@ -72,7 +72,10 @@ enum DrugLibrary {
         guard let url = bundle.url(forResource: "Drugs", withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let drugs = try? JSONDecoder().decode([Drug].self, from: data) else { return [] }
-        return drugs
+        guard let extra = bundle.url(forResource:"Canadian",withExtension:"json"),
+              let bytes = try? Data(contentsOf:extra),
+              let cards = try? JSONDecoder().decode([Drug].self,from:bytes) else {return drugs}
+        return drugs + cards
     }
 
     static let all: [Drug] = load()

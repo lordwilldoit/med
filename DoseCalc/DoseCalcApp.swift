@@ -8,6 +8,7 @@ struct DoseCalcApp: App {
 }
 
 struct ContentView: View {
+    @AppStorage("theme") private var theme = 0
     @AppStorage("lang") private var langRaw = Lang.fr.rawValue
     private var lang: Lang { Lang(rawValue: langRaw) ?? .fr }
 
@@ -19,7 +20,9 @@ struct ContentView: View {
                 .tabItem { Label(lang.t("Mes fiches", "My cards"), systemImage: "rectangle.stack.person.crop.fill") }
             StudyTools(lang: lang)
                 .tabItem { Label(lang.t("Calculs", "Calculators"), systemImage: "function") }
+            StudyHome(lang:lang).tabItem { Label(lang.t("Étude","Study"),systemImage:"graduationcap.fill") }
         }.tint(.indigo)
+        .preferredColorScheme(theme == 0 ? nil : (theme == 1 ? .light : .dark))
     }
 }
 
